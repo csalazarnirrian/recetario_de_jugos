@@ -49,7 +49,7 @@ src/
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/csalazarnirrian35-bit/recetario_de_jugos.git
    ```
 2. **Configurar la base de datos MySQL:**
    * Crea una base de datos vacía en MySQL Workbench o consola.
