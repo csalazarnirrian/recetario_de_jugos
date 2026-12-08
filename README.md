@@ -49,7 +49,7 @@ src/
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/csalazarnirrian35-bit/recetario_de_jugos.git
+   git clone https://github.com/csalazarnirrian/recetario_de_jugos
    ```
 2. **Configurar la base de datos MySQL:**
    * Crea una base de datos vacía en MySQL Workbench o consola.
@@ -65,4 +65,4 @@ src/
 **Cynthia del Carmen Salazar Nirrian**  
 Desarrolladora Full Stack Java Junior  
 *   **LinkedIn:** [www.linkedin.com/in/cynthia-salazar-nirrian-1b43a7435]
-*   **GitHub:** [https://github.com/csalazarnirrian35-bit]
+*   **GitHub:** [https://github.com/csalazarnirrian]
